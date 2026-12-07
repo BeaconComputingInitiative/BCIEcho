@@ -1,0 +1,510 @@
+{
+  "header": "BEACON COMPUTING INITIATIVE",
+  "lead_developer": "Chance Joaquin Boone",
+  "developer_initials": "CJB",
+  "timezone": "America/Los_Angeles",
+  "schema": "bci.source-document-manifest.v1",
+  "project_number": "P0005",
+  "document_number": "D000005",
+  "revision": 1,
+  "date": "2026-12-06",
+  "developer_seal": "CJB-DEV-2026-12-06-P0005-D000005-R0001",
+  "repository": "BeaconComputingInitiative/BCIEcho",
+  "snapshot_commit": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+  "scope": "Existing Markdown, text, reStructuredText, AsciiDoc, PDF, Word and OpenDocument source documents. BCI numbering/control files are excluded.",
+  "preservation_policy": "Hash original bytes; do not edit source content, headers, timestamps or developer logs. Store new IDs and verification evidence here. Audit issue time is distinct from historical source timestamps.",
+  "developer_logs": [
+    {
+      "path": "docs/history/commits-01.md",
+      "kind": "historical_commit_ledger",
+      "sha256": "b65383ba46eefe88a04946eb50536ec78221e3f2f02f881d2f5dffc7e99d7f38"
+    }
+  ],
+  "coverage": {
+    "documents_hashed": 9,
+    "unresolved_original_creation_dates": 9,
+    "alignment_counts": {
+      "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG": 3,
+      "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP": 5,
+      "DEVELOPER_OR_HISTORY_LOG_SOURCE": 1
+    }
+  },
+  "documents": [
+    {
+      "path": ".github/pull_request_template.md",
+      "project_number": "P0005",
+      "document_number": "D000007",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0005-D000007-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "8150d806c38c5d41c3c4a63725badbab1ad7bc9e72dd2d8dd6e2b7ec1cf81a69",
+      "bytes": 538,
+      "github_blob_sha": "9e37e1c9b8d262e5833fbc75a88dfcf3d7535458",
+      "source_snapshot_commit": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+          "author_date": "2026-10-27T03:37:16Z",
+          "committer_date": "2026-10-27T03:37:16Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+          "author_date": "2026-10-27T03:37:16Z",
+          "committer_date": "2026-10-27T03:37:16Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "README.md",
+      "project_number": "P0005",
+      "document_number": "D000008",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0005-D000008-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "8952b3ca9283aa7105cbbd75c703ea20278ed1c665cb622dcdc01f54765e76ea",
+      "bytes": 2704,
+      "github_blob_sha": "23564a01fc3daf7dfe12ce2c709f4a7566c3d9a5",
+      "source_snapshot_commit": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+          "author_date": "2026-10-27T03:37:16Z",
+          "committer_date": "2026-10-27T03:37:16Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "b46b59d95b4db811556819e2281f7ff0dc4b10d6",
+          "author_date": "2026-10-26T04:38:56Z",
+          "committer_date": "2026-10-26T04:38:56Z",
+          "subject": "docs: initialize BCIEcho with recovered-source provenance and verification status"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "b65383ba46eefe88a04946eb50536ec78221e3f2f02f881d2f5dffc7e99d7f38",
+            "log_kind": "historical_commit_ledger",
+            "line": 10,
+            "excerpt": "| [`29d7d5950f`](https://github.com/BeaconComputingInitiative/BCIEcho/commit/29d7d5950fbf407eff702a18226cf1ff3e5b33f5) | docs(BCIEcho): add red-accent icon and complete technical project description | 6 | 335 / 65 | `e06448f7422a` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "b65383ba46eefe88a04946eb50536ec78221e3f2f02f881d2f5dffc7e99d7f38",
+            "log_kind": "historical_commit_ledger",
+            "line": 11,
+            "excerpt": "| [`a3e54d6d58`](https://github.com/BeaconComputingInitiative/BCIEcho/commit/a3e54d6d58c5ed543f41a908ba71ce967afd5ea3) | docs: accurately distinguish recovered artifacts from unpublished local source | 1 | 7 / 3 | `9aeb1e038e8c` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "b65383ba46eefe88a04946eb50536ec78221e3f2f02f881d2f5dffc7e99d7f38",
+            "log_kind": "historical_commit_ledger",
+            "line": 17,
+            "excerpt": "| [`b46b59d95b`](https://github.com/BeaconComputingInitiative/BCIEcho/commit/b46b59d95b4db811556819e2281f7ff0dc4b10d6) | docs: initialize BCIEcho with recovered-source provenance and verification status | 1 | 54 / 0 | `c1631b9ba295` |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "assets/branding/BRANDING.md",
+      "project_number": "P0005",
+      "document_number": "D000009",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0005-D000009-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "0a17a1e576bbf552a1f7f9631434ff50046b7a5969298c7a88727e7164b3eab5",
+      "bytes": 1479,
+      "github_blob_sha": "ab63c6b222945f4ed21dd56c944efe08c2d14b79",
+      "source_snapshot_commit": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "29d7d5950fbf407eff702a18226cf1ff3e5b33f5",
+          "author_date": "2026-10-26T04:53:19Z",
+          "committer_date": "2026-10-26T04:53:19Z",
+          "subject": "docs(BCIEcho): add red-accent icon and complete technical project description"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "29d7d5950fbf407eff702a18226cf1ff3e5b33f5",
+          "author_date": "2026-10-26T04:53:19Z",
+          "committer_date": "2026-10-26T04:53:19Z",
+          "subject": "docs(BCIEcho): add red-accent icon and complete technical project description"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "b65383ba46eefe88a04946eb50536ec78221e3f2f02f881d2f5dffc7e99d7f38",
+            "log_kind": "historical_commit_ledger",
+            "line": 10,
+            "excerpt": "| [`29d7d5950f`](https://github.com/BeaconComputingInitiative/BCIEcho/commit/29d7d5950fbf407eff702a18226cf1ff3e5b33f5) | docs(BCIEcho): add red-accent icon and complete technical project description | 6 | 335 / 65 | `e06448f7422a` |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/CURRENT_STATE.md",
+      "project_number": "P0005",
+      "document_number": "D000010",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0005-D000010-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "78d8cf8e0bcdb3c65ec2c7341481fb84c29efc0270667bc1d3c311e814ea7c61",
+      "bytes": 3465,
+      "github_blob_sha": "96fae2bccbab23dfe5f97e4b57fc407c52797f5d",
+      "source_snapshot_commit": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 3,
+          "text": "**Snapshot date:** 2026-10-25  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "29d7d5950fbf407eff702a18226cf1ff3e5b33f5",
+          "author_date": "2026-10-26T04:53:19Z",
+          "committer_date": "2026-10-26T04:53:19Z",
+          "subject": "docs(BCIEcho): add red-accent icon and complete technical project description"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "7e0abf0083988e8e44115f1bfbbd96ca8d0c1b2f",
+          "author_date": "2026-10-26T04:39:57Z",
+          "committer_date": "2026-10-26T04:39:57Z",
+          "subject": "docs: record Echo source provenance and test failures"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "b65383ba46eefe88a04946eb50536ec78221e3f2f02f881d2f5dffc7e99d7f38",
+            "log_kind": "historical_commit_ledger",
+            "line": 10,
+            "excerpt": "| [`29d7d5950f`](https://github.com/BeaconComputingInitiative/BCIEcho/commit/29d7d5950fbf407eff702a18226cf1ff3e5b33f5) | docs(BCIEcho): add red-accent icon and complete technical project description | 6 | 335 / 65 | `e06448f7422a` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "b65383ba46eefe88a04946eb50536ec78221e3f2f02f881d2f5dffc7e99d7f38",
+            "log_kind": "historical_commit_ledger",
+            "line": 16,
+            "excerpt": "| [`7e0abf0083`](https://github.com/BeaconComputingInitiative/BCIEcho/commit/7e0abf0083988e8e44115f1bfbbd96ca8d0c1b2f) | docs: record Echo source provenance and test failures | 1 | 41 / 0 | `331e97739e2a` |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/PORTFOLIO_AUDIT.md",
+      "project_number": "P0005",
+      "document_number": "D000011",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0005-D000011-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "78c28d080ebc5d45de678d33fd942e276307df775f232921d2f9e8449da4a38a",
+      "bytes": 2508,
+      "github_blob_sha": "187cbdc352b1b7317581bfbbff3204bfbe1597bd",
+      "source_snapshot_commit": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+          "author_date": "2026-10-27T03:37:16Z",
+          "committer_date": "2026-10-27T03:37:16Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+          "author_date": "2026-10-27T03:37:16Z",
+          "committer_date": "2026-10-27T03:37:16Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/PROJECT_OVERVIEW.md",
+      "project_number": "P0005",
+      "document_number": "D000012",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0005-D000012-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "73809ee8ca503e4bac7213ee24666c4a87787d4c3c99db48f719af53446ee7ec",
+      "bytes": 15927,
+      "github_blob_sha": "2acec16b085bcb63d764dac45386bbec3d2429f2",
+      "source_snapshot_commit": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "29d7d5950fbf407eff702a18226cf1ff3e5b33f5",
+          "author_date": "2026-10-26T04:53:19Z",
+          "committer_date": "2026-10-26T04:53:19Z",
+          "subject": "docs(BCIEcho): add red-accent icon and complete technical project description"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "29d7d5950fbf407eff702a18226cf1ff3e5b33f5",
+          "author_date": "2026-10-26T04:53:19Z",
+          "committer_date": "2026-10-26T04:53:19Z",
+          "subject": "docs(BCIEcho): add red-accent icon and complete technical project description"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "b65383ba46eefe88a04946eb50536ec78221e3f2f02f881d2f5dffc7e99d7f38",
+            "log_kind": "historical_commit_ledger",
+            "line": 10,
+            "excerpt": "| [`29d7d5950f`](https://github.com/BeaconComputingInitiative/BCIEcho/commit/29d7d5950fbf407eff702a18226cf1ff3e5b33f5) | docs(BCIEcho): add red-accent icon and complete technical project description | 6 | 335 / 65 | `e06448f7422a` |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/REPOSITORY_HYGIENE.md",
+      "project_number": "P0005",
+      "document_number": "D000013",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0005-D000013-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "cfbb50e33ba69dc6063476c5f05dda6a2a6ee4024d134055f17cd05447c2870e",
+      "bytes": 3590,
+      "github_blob_sha": "0e675adc37dd87d6a4933f9a95e39a8bca7d9a77",
+      "source_snapshot_commit": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+          "author_date": "2026-10-27T03:37:16Z",
+          "committer_date": "2026-10-27T03:37:16Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+          "author_date": "2026-10-27T03:37:16Z",
+          "committer_date": "2026-10-27T03:37:16Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/REPOSITORY_SHA256SUMS.txt",
+      "project_number": "P0005",
+      "document_number": "D000014",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0005-D000014-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "cdc39248dbf0e4cb4551a0201d360994d8ec5789ca8ec081ac749bdda1142313",
+      "bytes": 652,
+      "github_blob_sha": "1d193ed3c4b23d8962cbb8a7d51ffc19f7067618",
+      "source_snapshot_commit": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+          "author_date": "2026-10-27T03:37:16Z",
+          "committer_date": "2026-10-27T03:37:16Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "29d7d5950fbf407eff702a18226cf1ff3e5b33f5",
+          "author_date": "2026-10-26T04:53:19Z",
+          "committer_date": "2026-10-26T04:53:19Z",
+          "subject": "docs(BCIEcho): add red-accent icon and complete technical project description"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "b65383ba46eefe88a04946eb50536ec78221e3f2f02f881d2f5dffc7e99d7f38",
+            "log_kind": "historical_commit_ledger",
+            "line": 10,
+            "excerpt": "| [`29d7d5950f`](https://github.com/BeaconComputingInitiative/BCIEcho/commit/29d7d5950fbf407eff702a18226cf1ff3e5b33f5) | docs(BCIEcho): add red-accent icon and complete technical project description | 6 | 335 / 65 | `e06448f7422a` |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/history/commits-01.md",
+      "project_number": "P0005",
+      "document_number": "D000015",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0005-D000015-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "b65383ba46eefe88a04946eb50536ec78221e3f2f02f881d2f5dffc7e99d7f38",
+      "bytes": 2528,
+      "github_blob_sha": "35ddb2d53f0f289c19a4375838d7a0da68fec852",
+      "source_snapshot_commit": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+          "author_date": "2026-10-27T03:37:16Z",
+          "committer_date": "2026-10-27T03:37:16Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e7be90545318aec21fbfdea6eb4b000cb2fa0ecf",
+          "author_date": "2026-10-27T03:37:16Z",
+          "committer_date": "2026-10-27T03:37:16Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "DEVELOPER_OR_HISTORY_LOG_SOURCE",
+        "references": [],
+        "note": "This log is preserved and hashed as source evidence; its entries are checked against available Git history where referenced by other documents."
+      }
+    }
+  ]
+}
